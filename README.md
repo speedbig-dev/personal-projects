@@ -1,2 +1,3 @@
-# personal-projects
-个人学习与实验项目
+# Personal Projects
+
+这是一个用于记录个人学习、实验和小项目的仓库。
